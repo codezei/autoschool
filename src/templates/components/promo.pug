@@ -3,10 +3,8 @@ section.promo.section#promo
         .promo-grid
             .promo-grid__head.promo__head
                 .pre-title Автошкола «Центр»
-                //- H1 скорочено до 56 символів (Screaming Frog ліміт - 70). Концентрований SEO-ключ.
-                h1.title.promo__title Автошкола у&nbsp;Кропивницькому: курси водіння категорії&nbsp;B
+                h1.title.promo__title Автошкола у&nbsp;Кропивницькому &mdash; #[span.d-ib.text-accent курси водіння категорії&nbsp;B]
 
-                //- Замінили h2 на p, щоб не порушувати ієрархію заголовків і прибрати помилку Screaming Frog
                 p.subtitle.promo__subtitle.h5.text-light Отримати посвідчення водія простіше, ніж здається. <br>Практика на офіційних маршрутах ТСЦ, сучасні авто та повний супровід.
 
             .promo-grid__list.promo__list
@@ -19,7 +17,6 @@ section.promo.section#promo
                 .card.card-primary
                     .card__body
                         .card__frame
-                            //- Змінили h3 на p, оскільки це елемент UI, а не структурний розділ сторінки
                             p.card__title.h5.text-bold Повний курс (теорія + практика)
                             .row.row-cols-2
                                 .col
@@ -43,7 +40,6 @@ section.promo.section#promo
                     source(srcset="img/student-mob.webp" type="image/webp" media="(max-width: 575px)")
                     source(srcset="img/student-mob.png" media="(max-width: 575px)")
                     source(srcset="img/student.webp" type="image/webp")
-                    //- LCP Зображення: атрибути пріоритету залишені правильними
                     img.promo__graduate-img(src="img/student.png", alt="Учень автошколи Центр Кропивницький з посвідченням водія", width="974", height="987", loading="eager", fetchpriority="high")
 
             .promo-grid__proof.promo__proof

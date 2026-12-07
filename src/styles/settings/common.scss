@@ -503,7 +503,9 @@ br {
         // background: color-mix(in srgb, var(--color-1-tint-1) 70%, transparent);
     }
 }
-
+.d-ib {
+    display: inline-block;
+}
 .pre-title {
     font-size: 0.9em;
     margin-bottom: 0.5rem;
